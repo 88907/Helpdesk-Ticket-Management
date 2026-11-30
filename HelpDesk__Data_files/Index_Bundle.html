@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- saved from url=(0057)https://insights.microsoft.com/App/Index_Bundle?preload=1 -->
+<html lang="en-US" dir="ltr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style data-merge-styles="true"></style><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5"><meta name="format-detection" content="telephone=no"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; require-trusted-types-for 'script'; script-src 'nonce-FEOBEBWVWAbmIDn8k2Dn4YhGHDAnI4vl6Dm02hrgQPs=' https://*.officeapps.com https://*.officeapps.live.com https://*.microsoft.com https://*.cdn.office.net https://officeapis.onecdn.sovcloud-static.fr https://officeapis.onecdn.sovcloud-static.de 'self'; font-src https://*.sharepointonline.com https://*.cdn.office.net/ https://officeapis.onecdn.sovcloud-static.fr https://officeapis.onecdn.sovcloud-static.de; connect-src https://*.microsoft.com https://*.cdn.office.net/appsforoffice/ https://officeapis.onecdn.sovcloud-static.fr https://officeapis.onecdn.sovcloud-static.de 'self'; img-src https://*.microsoft.com 'self' data:; frame-src https://*.officeapps.live.com https://*.microsoft.com https://*.cdn.office.net/appsforoffice https://officeapis.onecdn.sovcloud-static.fr https://officeapis.onecdn.sovcloud-static.de https://*.microsoftonline.com 'self';"><script id="excel-js-script" nonce="FEOBEBWVWAbmIDn8k2Dn4YhGHDAnI4vl6Dm02hrgQPs=" data-enable-trusted-types="1" src="./excel.js.download"></script><link id="preconnect-link" rel="preconnect" href="https://insights.microsoft.com/"><link id="dns-link" rel="dns-prefetch" href="https://insights.microsoft.com/"><script nonce="FEOBEBWVWAbmIDn8k2Dn4YhGHDAnI4vl6Dm02hrgQPs=">var hostname = window.location.hostname;
+            document.getElementById('preconnect-link').href = 'https://' + hostname;
+            document.getElementById('dns-link').href = '//' + hostname;
+
+            const trustedTypePolicy = window.trustedTypes
+                ? window.trustedTypes.createPolicy('office-loader', { createScriptURL: function(s) { return s; } })
+                : null;
+
+            const createTrustedSrc = function(src) {
+                return trustedTypePolicy ? trustedTypePolicy.createScriptURL(src) : src;
+            };
+
+            const initializeOffice = function() {
+                Office.initialize = function() {};
+                const mainTag = document.createElement('script');
+                mainTag.setAttribute('nonce', 'FEOBEBWVWAbmIDn8k2Dn4YhGHDAnI4vl6Dm02hrgQPs=');
+                mainTag.setAttribute('src', createTrustedSrc('/dist/main-client.js'));
+                mainTag.onerror = function() {
+                    console.error('Failed to load /dist/main-client.js');
+                };
+                document.head.appendChild(mainTag);
+            };
+
+            // Reference: https://learn.microsoft.com/en-us/office/dev/add-ins/publish/government-cloud-guidance
+            let scriptSrc = 'https://appsforoffice.microsoft.com/lib/beta/hosted';
+            if (hostname === 'api.gcc.insights.usgovcloudapi.net')
+                scriptSrc = 'https://appsforoffice.gcc.cdn.office.net/appsforoffice/lib/beta/hosted';
+            else if (hostname === 'api.gcch.insights.usgovcloudapi.net')
+                scriptSrc = 'https://appsforoffice.gcch.cdn.office.net/appsforoffice/lib/beta/hosted';
+            else if (hostname === 'api.dod.insights.usgovcloudapi.net')
+                scriptSrc = 'https://appsforoffice.dod.cdn.office.net/appsforoffice/lib/beta/hosted';
+            else if (hostname === 'api.fr.insights.sovcloud-api.fr')
+                scriptSrc = 'https://officeapis.onecdn.sovcloud-static.fr/beta';
+            else if (hostname === 'api.de.insights.sovcloud-api.de')
+                scriptSrc = 'https://officeapis.onecdn.sovcloud-static.de/beta';
+            else if (false)
+                scriptSrc = 'https://appsforoffice.edog.officeapps.live.com/lib/beta/hosted';
+            scriptSrc = scriptSrc + "/excel.js";
+            const scriptTag = document.getElementById('excel-js-script');
+            scriptTag.onload = initializeOffice;
+            scriptTag.onerror = function() {
+                console.error('Failed to load excel.js');
+            };
+
+            scriptTag.setAttribute('src', createTrustedSrc(scriptSrc));</script><script nonce="FEOBEBWVWAbmIDn8k2Dn4YhGHDAnI4vl6Dm02hrgQPs=" src="./main-client.js.download"></script></head><body marginwidth="0" marginheight="0" class="ms-Fabric--isFocusVisible platform-online theme-colorful"><div id="InsightServices"><div class="ms-Fabric app root-97" lang="en-US"><header class="app__header"></header><main class="app__scroll app__scroll-at-top app__scroll-at-bottom" role="main"><div class="scroll" style="position: relative; overflow: hidden; width: 100%;"><div class="custom-scrollbar"><div class="scroll-container"><div class="section"><div class="recommendations"><div class="recommendations__content"></div><div class="recommendations__footer"></div></div></div></div></div><div style="position: absolute; height: 6px; right: 2px; bottom: 2px; left: 2px; border-radius: 3px;"><div></div></div><div class="scroll__track-vertical"><div class="scroll__thumb-vertical"></div></div></div></main><div class="app__footer"></div></div></div><link rel="stylesheet" href="./main.css"></body></html>
